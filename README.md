@@ -43,4 +43,6 @@ cp -R "$DEVELOPMENT_POLICIES_ROOT/.agents/skills/development-policies" "$HOME/.a
 
 既存の同名 Skill がある場合は、上書きする前に内容を確認する。Codex の実行環境から原本を読み取れることを確認する。原本の版はプロジェクトで合意したタグ・コミットに固定してもよい。Skill 本体は原本のコピーではなく参照の入口なので、規則の更新は共通ポリシー側で行う。別の実行環境へ持ち込む際も原本へのアクセスを確保する。
 
-公開ライセンスは未決定のためこの一式には含めていない。
+## ライセンス
+
+[MIT License](LICENSE) — Copyright (c) 2027 Kenji Arai
